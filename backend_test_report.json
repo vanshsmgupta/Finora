@@ -1,0 +1,86 @@
+{
+  "total_tests": 13,
+  "passed_tests": 13,
+  "failed_tests": 0,
+  "success_rate": 100.0,
+  "test_results": [
+    {
+      "test": "User Registration",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2026-01-15T10:04:11.897543"
+    },
+    {
+      "test": "Get User Profile",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2026-01-15T10:04:11.935800"
+    },
+    {
+      "test": "Update Financial Profile",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2026-01-15T10:04:11.984438"
+    },
+    {
+      "test": "Update Monthly Expenses",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2026-01-15T10:04:12.037661"
+    },
+    {
+      "test": "Get Monthly Expenses",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2026-01-15T10:04:12.070651"
+    },
+    {
+      "test": "Create Daily Expense",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2026-01-15T10:04:12.153364"
+    },
+    {
+      "test": "Get Daily Expenses",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2026-01-15T10:04:12.188260"
+    },
+    {
+      "test": "Generate AI Recommendations",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2026-01-15T10:04:40.541396"
+    },
+    {
+      "test": "AI Recommendation Structure",
+      "status": "PASS",
+      "details": "Valid recommendation format",
+      "timestamp": "2026-01-15T10:04:40.542035"
+    },
+    {
+      "test": "Get Latest Recommendation",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2026-01-15T10:04:40.616872"
+    },
+    {
+      "test": "Dashboard Analytics",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2026-01-15T10:04:40.656448"
+    },
+    {
+      "test": "Analytics Data Structure",
+      "status": "PASS",
+      "details": "All required fields present",
+      "timestamp": "2026-01-15T10:04:40.657201"
+    },
+    {
+      "test": "Get Financial Insights",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2026-01-15T10:04:40.690672"
+    }
+  ]
+}
