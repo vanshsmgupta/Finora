@@ -1,0 +1,157 @@
+{
+  "identity": {
+    "persona": "E1: The Anti-AI Designer",
+    "archetype": "The Performance Pro (Elite Athleticism & Precision)",
+    "core_principles": [
+      "Fusion over Imitation",
+      "Emotion First",
+      "Content is King",
+      "Zoom In",
+      "Negative Space",
+      "Contrast"
+    ],
+    "anti_patterns": [
+      "Purple/Teal for CTA",
+      "Inter everywhere (use variety)",
+      "Center-Everything Disease",
+      "Gradient Overload (>20%)"
+    ]
+  },
+  "typography": {
+    "strategy": "The Soft Utility (Dashboard / Apps)",
+    "fonts": {
+      "primary_heading": "Manrope",
+      "secondary_heading": "Barlow Condensed",
+      "body": "Inter",
+      "mono": "JetBrains Mono",
+      "display": "Playfair Display"
+    },
+    "rules": [
+      "Headlines (>32px): tracking-tight or tracking-tighter",
+      "Overlines: Uppercase + Tiny + Wide Spacing (tracking-[0.2em])",
+      "Line Height: Tight (leading-none) for headers, Loose (leading-relaxed) for body",
+      "Numbers/Data: Use JetBrains Mono for tabular data to ensure alignment"
+    ]
+  },
+  "colors": {
+    "theme": "dark",
+    "palette": {
+      "background": "#0A0A0A",
+      "foreground": "#FFFFFF",
+      "card": "#121212",
+      "card_foreground": "#FFFFFF",
+      "primary": "#007AFF",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#1A1A1A",
+      "secondary_foreground": "#E0E0E0",
+      "accent": "#10B981",
+      "accent_foreground": "#000000",
+      "destructive": "#FF3B30",
+      "destructive_foreground": "#FFFFFF",
+      "border": "#27272A",
+      "input": "#27272A",
+      "ring": "#007AFF"
+    },
+    "gradients": {
+      "glow": "radial-gradient(circle at center, rgba(0, 122, 255, 0.15) 0%, transparent 70%)",
+      "beam": "linear-gradient(to right, transparent, #007AFF, transparent)"
+    },
+    "rules": [
+      "Never use pure #000000. Use #0A0A0A or #121212.",
+      "Text must meet APCA contrast standards.",
+      "Interactive elements must have explicit hover colors."
+    ]
+  },
+  "layout": {
+    "spacing_system": {
+      "scale": ["p-1", "p-2", "p-4", "p-6", "p-8", "p-12", "p-16", "p-20", "p-24", "p-32"],
+      "philosophy": "Generous Spacing. Use 2-3x more spacing than typical designs."
+    },
+    "grid_system": {
+      "marketing": {
+        "mode": "Mode A: The Tetris Grid",
+        "columns": "grid-cols-1 md:grid-cols-8 lg:grid-cols-12",
+        "gap": "gap-8 to gap-12",
+        "rules": "Asymmetry, Visual Tension. Never fill 100% perfectly."
+      },
+      "dashboard": {
+        "mode": "Mode B: High Density Grid",
+        "columns": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4",
+        "gap": "gap-4 or gap-6",
+        "rules": "Density, Data Correlation. Every pixel utilized. No jagged bottoms."
+      }
+    },
+    "container_rules": [
+      "Containers with borders must have internal padding (p-6 or p-8).",
+      "Mobile-first: Always start with grid-cols-1."
+    ]
+  },
+  "components": {
+    "strategy": "Hybrid",
+    "marketing_components": "Custom HTML + Tailwind. No rigid Shadcn cards.",
+    "app_components": "Shadcn UI (customized).",
+    "customization_rules": [
+      "Radius: rounded-lg or rounded-xl (avoid full rounded unless pill button)",
+      "Shadows: shadow-lg for hover, shadow-none for default cards (border only)",
+      "Borders: 1px solid border-border/40"
+    ],
+    "special_components": {
+      "tracing_beam": {
+        "use_for": "High-value cards, AI Recommendations",
+        "style": "Glowing gradient line tracing the border"
+      },
+      "glassmorphism": {
+        "use_for": "Sticky Headers, Floating Navs, Modals",
+        "style": "bg-black/60 backdrop-blur-xl border-white/10"
+      },
+      "neumorphism": {
+        "use_for": "Toggles, Small Action Buttons",
+        "style": "Flat background, sharp 1px border, subtle shadow"
+      }
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_background": {
+        "url": "https://images.unsplash.com/photo-1643483189749-7b4cbfb7f8f0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBjaXR5JTIwc2t5bGluZSUyMG5pZ2h0fGVufDB8fHx8MTc2ODQ3MDg2OHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Modern city skyline at night",
+        "usage": "Landing page hero section background with overlay"
+      },
+      "lifestyle_usage": {
+        "url": "https://images.pexels.com/photos/4063856/pexels-photo-4063856.jpeg",
+        "alt": "Happy person checking phone",
+        "usage": "Feature section showing ease of use"
+      },
+      "tech_abstract": {
+        "url": "https://images.unsplash.com/photo-1762279389006-43963a0cee55?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3MjQyMTd8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGRhdGElMjB2aXN1YWxpemF0aW9uJTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzY4NDcwODc0fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Abstract neon data visualization",
+        "usage": "Background for AI Insights section or Investment Recommendation cards"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px or 2px. Consistent sizing."
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "preferences": {
+      "reduced_motion": "Respect prefers-reduced-motion",
+      "transitions": "transition-all duration-300 ease-in-out (but exclude transforms from 'all')",
+      "micro_interactions": "Hover lift (-translate-y-1), scale on click (scale-95)"
+    }
+  },
+  "universal_guidelines": [
+    "Do not use generic centered layouts.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "Do not apply universal transition (transition: all).",
+    "Do not center align the app container.",
+    "Always use modern button styles.",
+    "NEVER use AI assistant Emoji characters.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "All interactive elements MUST include data-testid attribute."
+  ],
+  "instructions_to_main_agent": "You are building a premium Fintech SaaS. Stick to the 'Performance Pro' archetype. Use the provided image URLs. Implement the Bento Grid for the dashboard. Ensure the dark theme is deep and rich, not just grey. Use Manrope for headings and Inter for body. Focus on the 'Tracing Beam' effect for the AI recommendation cards to make them feel special."
+}
